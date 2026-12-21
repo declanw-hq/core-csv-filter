@@ -1,0 +1,11 @@
+# declanw-hq local ignores (6298c5)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
